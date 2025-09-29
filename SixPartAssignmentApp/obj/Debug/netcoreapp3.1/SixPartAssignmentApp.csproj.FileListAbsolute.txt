@@ -1,0 +1,13 @@
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.csproj.AssemblyReference.cache
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.AssemblyInfoInputs.cache
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.AssemblyInfo.cs
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.csproj.CoreCompileInputs.cache
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.exe
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.deps.json
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.runtimeconfig.json
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.runtimeconfig.dev.json
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.dll
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\bin\Debug\netcoreapp3.1\SixPartAssignmentApp.pdb
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.dll
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.pdb
+C:\Users\gabf1\source\repos\SixPartAssignmentApp\SixPartAssignmentApp\obj\Debug\netcoreapp3.1\SixPartAssignmentApp.genruntimeconfig.cache
